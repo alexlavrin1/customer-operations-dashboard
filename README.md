@@ -8,4 +8,6 @@ Open `index.html` in a modern browser. No dependencies, accounts, environment va
 
 ## Scope
 
-This is a standalone illustrative demo, not the production system. It has no Stripe, Supabase, Slack or email integration and does not store changes. Review the contents and confirm you have permission to share the underlying idea and any adapted work before publishing.
+The original workflow included Stripe for payment events, Slack for internal notifications, email for customer follow-ups, and AI-powered automations for contacting customers.
+
+This standalone demo uses fictional data and simulates follow-ups locally. It does not use AI, connect to Stripe, Supabase, Slack or email, send messages, process payments, or store changes.
